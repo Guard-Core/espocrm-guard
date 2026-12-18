@@ -18,7 +18,7 @@
   "type": "module",
   "author": "Renzo Franceschini <rennf93@guard-core.com>",
   "dependencies": {
-    "espo-extension-tools": "github:espocrm/extension-tools#0.4.6",
+    "espo-extension-tools": "github:espocrm/extension-tools#0.5.0",
     "fs-extra": "^11.4.1"
   },
   "engines": {
